@@ -1,5 +1,3 @@
-# Git Flow usage
-
 This repository use Git as version manager. In particular, it use Git Flow for the branch organization. By default, Git Flow creates two main branch:
 
 ## * master
