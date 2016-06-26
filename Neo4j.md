@@ -12,4 +12,4 @@
 
 `./neo4j start`
 
-* Test neo4j is up with this link **http://localhost:7474**
+* Test if neo4j is up **http://localhost:7474**
