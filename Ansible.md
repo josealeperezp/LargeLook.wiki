@@ -2,13 +2,13 @@
 
 Inside the ansible folder, you will find the following: 
 
-* host_vars: contains variables that are used for the playbooks
+* **host_vars**: contains variables that are used for the playbooks
 
-* roles: contains the playbooks
+* **roles**: contains the playbooks
 
-* *.yml: represent the playbooks that are defined inside roles. Another way to see it: represents the modules that will be installed. For example, one of the modules is API, then there is a .yml file called api and a playbook inside the roles folder
+* ***.yml**: represent the playbooks that are defined inside roles. Another way to see it: represents the modules that will be installed. For example, one of the modules is API, then there is a .yml file called api and a playbook inside the roles folder
 
-* local, remote, etc: represents the environment in where the playbooks can be installed.
+* **local, remote, etc**: represents the environment in where the playbooks can be installed.
 
 # Inside host vars
 
@@ -20,13 +20,13 @@ There are several folder. Each folder represents a playbook. A playbook is a mod
 
 For example, lets take a look at the API folder. This folder contains the following folders:
 
-* meta: the main.yml inside has the name of the dependencies (other roles that need to be installed before the installation of the current playbook)
+* **meta**: the main.yml inside has the name of the dependencies (other roles that need to be installed before the installation of the current playbook)
 
-* tasks: the main.yml inside has the instructions (like bash commands) that need to be executed for the playbook to be installed. This file actually represents the installation scripts of our module. 
+* **tasks**: the main.yml inside has the instructions (like bash commands) that need to be executed for the playbook to be installed. This file actually represents the installation scripts of our module. 
 
-* templates: contains the configuration files that will be send to the virtual machine in where we are installing our module. Normally this folder contains the .ini, .properties, .conf, etc...
+* **templates**: contains the configuration files that will be send to the virtual machine in where we are installing our module. Normally this folder contains the .ini, .properties, .conf, etc...
 
-* files: most of the case this file is a symbolic link to a real folder in where are the files that we want to seen to the virtual machine. In some case those files represents the application that we want to install.
+* **files**: most of the case this file is a symbolic link to a real folder in where are the files that we want to seen to the virtual machine. In some case those files represents the application that we want to install.
 
 # Configuration of the remote host
 
@@ -54,6 +54,10 @@ Of course, for use ansible you will need to install it first. Install it with ap
 
 `sudo apt-get install ansible`
 
+# Execute ansible
 
+The basic syntax for execute a playbook is this one:
+
+`ansible-playbook`
 
  
