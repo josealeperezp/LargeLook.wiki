@@ -2,7 +2,7 @@
 
 **LargeLook/oauth2/user**
 
-* description: Request user permissions in order to access gmail info
+* description: Request user permissions in order to access to gmail info
 * method: GET
 
 **LargeLook/email/get_emails**
