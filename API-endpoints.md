@@ -20,7 +20,10 @@
  * key_words
    * type: text
     * require: false
- * key_words
+ * after
+   * type: text
+    * require: false
+ * before
    * type: text
     * require: false
  * n
