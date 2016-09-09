@@ -20,6 +20,9 @@
  * key_words
    * type: text
     * require: false
+ * key_words
+   * type: text
+    * require: false
  * n
    * type: integer
     * require: false
